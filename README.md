@@ -1,6 +1,6 @@
 # Minho Kang
 
-Finance student at Emory (frontier tech × institutional finance). I don't write code by hand — I build production systems with AI pair-programming and live inside them every day. Everything below runs in production, in daily use, built with Claude Code between May and August 2026.
+Finance student at Emory (frontier tech × institutional finance). I don't write code by hand. I build production systems with AI pair-programming and live inside them every day. Everything below runs in production, in daily use, built with Claude Code between May and August 2026.
 
 ## What I've built
 
@@ -14,4 +14,4 @@ Finance student at Emory (frontier tech × institutional finance). I don't write
 
 ## How I work
 
-Systems first: written contracts the AI operates inside, precomputed facts so models narrate instead of guessing, feedback loops that grade the output (a calibration scorecard grades the newsletter's portfolio calls against subsequent price action; the health briefing is prompt-blocked from classifying what Python can compute). The interesting failures are documented in each README — UTC date-boundary bugs, macOS TCC silently killing launchd jobs, alert mechanisms that fired daily until they were redesigned as events instead of themes.
+Systems first: written contracts the AI operates inside, precomputed facts so models narrate instead of guessing, feedback loops that grade the output (a calibration scorecard grades the newsletter's portfolio calls against subsequent price action; the health briefing is prompt-blocked from classifying what Python can compute). The interesting failures are documented in each README: UTC date-boundary bugs, macOS TCC silently killing launchd jobs, alert mechanisms that fired daily until they were redesigned as events instead of themes.
