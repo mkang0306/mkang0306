@@ -1,6 +1,6 @@
 # Minho Kang
 
-Finance student at Emory (frontier tech × institutional finance). I don't write code by hand. I build production systems with AI pair-programming and live inside them every day. Everything below runs in production, in daily use, built with Claude Code between May and August 2026.
+Finance, Organization & Management, and Data Science student at Emory (frontier tech × institutional finance). Everything below runs in production, in daily use, built with Claude Code since May 2026.
 
 ## What I've built
 
