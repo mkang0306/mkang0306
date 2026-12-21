@@ -1,29 +1,36 @@
-# Minho Kang
+# Hey, I'm Minho
 
-BBA in Finance and Organization & Management at Emory's Goizueta Business School, double major in Data Science. Director of Research at Blockchain at Emory. I work where frontier technology meets institutional finance, and I learn a field by building in it.
+I'm a student at Emory studying finance, organization & management, and data science, and I'm the Director of Research at Blockchain at Emory. I'm fascinated by the gap between how fast frontier tech is moving and how slowly institutions adopt it, and I want to be one of the people who helps translate between the two.
 
-I don't write code by hand. I design the system, write the rules the AI works inside, and debug by reading what it produced. Everything below was built with Claude Code since May 2026.
+I started building with Claude Code in May 2026. I'm not a traditional programmer. I figure out what I want a tool to do, work it out with Claude, and keep fixing it until I actually trust it. Most of what's here started because I wanted something for myself and couldn't find it.
 
-## Built and running
+## Things I've built
 
-| Project | What it does | Proof it works |
-|---|---|---|
-| [news-pipeline](https://github.com/mkang0306/news-pipeline) | A 6 AM newsletter: fetches 20+ sources, a small model curates, a larger one writes the analysis, and every article is read in full before it's summarized | 140+ daily and 25+ weekly issues since May |
-| [health-dashboard](https://github.com/mkang0306/health-dashboard) | Turns Whoop data into decisions: a lifestyle engine tracking 78 correlations and a weekly deep analysis that only reports findings it hasn't already told me | Running daily since May |
-| [fantasy-football-pipeline](https://github.com/mkang0306/fantasy-football-pipeline) | Prices every trade in a 12-team league for both sides' lineups, and exploits other managers' recency bias with guardrails against my own | Ran every week of the 2026 season |
-| [portfolio-dashboard](https://github.com/mkang0306/portfolio-dashboard-public) | My portfolio with written sell triggers, AI thesis checks and tax-aware rebalancing, all data kept local | First outside user: my brother |
+**[news-pipeline](https://github.com/mkang0306/news-pipeline)**
+My morning newsletter. It pulls from 20+ sources, has AI pick out and write up what actually matters, and lands in my inbox by 6 AM. It's sent 140+ issues since May, and it's how I read the news now.
+
+**[health-dashboard](https://github.com/mkang0306/health-dashboard)**
+I got really into my Whoop data and wanted to understand what actually moves my sleep and recovery. This pulls everything into one place, tracks the lifestyle stuff Whoop can't see, and sends me a weekly analysis. It's been running every day since May.
+
+**[fantasy-football-pipeline](https://github.com/mkang0306/fantasy-football-pipeline)**
+Built for my 12-team league this season. It looks for trades both sides would actually say yes to, and tries to take advantage of managers who overreact to one big week. It overreacted once itself, so I gave it some guardrails.
+
+**[portfolio-dashboard](https://github.com/mkang0306/portfolio-dashboard-public)**
+Where I track my own investments, with the sell rules I wrote for each position. My brother uses it too.
 
 ## Research
 
-[**Tokenized US Treasuries: How Real-World Assets Actually Work On-Chain**](https://github.com/mkang0306/tokenized-treasuries-research) (April 2026). Market structure, issuer strategies (BlackRock BUIDL, Ondo, Franklin Templeton BENJI, Superstate), why permissioned assets struggle on permissionless rails, and where the layering risk sits. Paper and deck.
+**[Tokenized US Treasuries](https://github.com/mkang0306/tokenized-treasuries-research)**
+My paper for Blockchain at Emory (April 2026) on how real-world assets actually work on-chain: who the players are, why plugging them into DeFi is harder than it sounds, and where the risks pile up. The paper and the deck are both in the repo.
 
-## Infrastructure
+## Behind the scenes
 
-- [second-brain-architecture](https://github.com/mkang0306/second-brain-architecture): the memory system underneath the projects above. A markdown vault that gives my AI tools context across sessions, with capture hooks, nightly synthesis and a weekly accountability review. The vault itself stays private; this is the design.
-- [reels-capture](https://github.com/mkang0306/reels-capture): a Telegram bot that saves reels, posts and links into the vault, with transcription that runs entirely on the laptop (Korean included).
+**[second-brain-architecture](https://github.com/mkang0306/second-brain-architecture)**
+The memory system that ties everything together, so my AI tools remember context from one conversation to the next. The vault itself is private. This is how it works.
 
-## What building these taught me
+**[reels-capture](https://github.com/mkang0306/reels-capture)**
+A Telegram bot I made to save reels and links I wanted to come back to, with transcription that runs right on my laptop (Korean too).
 
-- **Let code count; let the model narrate.** Whenever a model classified something from summary numbers, it got it wrong. Now Python computes the facts and the model only explains them.
-- **An alert that fires every day is noise.** My portfolio tags fired about 8 times a day until I rebuilt them to need a named trigger plus a hard new datapoint. Now most days correctly show nothing.
-- **Silent failures are the expensive ones.** macOS quietly killing scheduled jobs, and a time-zone bug that only appeared after 2 AM, each meant no output and no error message. Each README documents its failures and what fixed them.
+---
+
+If any of this sounds interesting, I'd love to talk. You can find me on [LinkedIn](https://www.linkedin.com/in/minho-kang-/).
