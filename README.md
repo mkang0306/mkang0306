@@ -6,11 +6,18 @@ Finance, Organization & Management, and Data Science student at Emory (frontier 
 
 | Project | What it is | Stack |
 |---|---|---|
-| [health-dashboard](https://github.com/mkang0306/health-dashboard) | Whoop biometrics → AI morning briefing, 78-correlation lifestyle engine, weekly deep-analysis pass. Emailed to me every morning since May. | Next.js 15, Python, SQLite, Whoop API v2, Claude API, launchd |
-| [news-pipeline](https://github.com/mkang0306/news-pipeline) | Daily AI newsletter: 20 sources fetched, Haiku curates, Sonnet writes the editorial, delivered by 6 AM. 60+ published issues. | Python, Gmail API, RSS, two-model pipeline |
+| [health-dashboard](https://github.com/mkang0306/health-dashboard) | Whoop biometrics → 78-correlation lifestyle engine and a weekly deep-analysis pass with permanent novelty memory (a finding returns only when it materially changes). Running daily since May. | Next.js 15, Python, SQLite, Whoop API v2, Claude API, launchd |
+| [news-pipeline](https://github.com/mkang0306/news-pipeline) | Daily AI newsletter: 20 sources fetched, Haiku curates, Sonnet writes the editorial, delivered by 6 AM. Every article read in full before it's summarized. 140+ published issues. | Python, Gmail API, RSS, two-model pipeline |
 | [portfolio-dashboard](https://github.com/mkang0306/portfolio-dashboard-public) | Local-first, YAML-driven portfolio dashboard with written sell triggers, AI thesis-fit scans, tax-aware rebalancing. First external user: my brother. | Next.js 15, Python (yfinance), GitHub Actions |
+| [fantasy-football-pipeline](https://github.com/mkang0306/fantasy-football-pipeline) | ESPN fantasy football waiver and trade-market report: transparent value model (VORP), recency-bias buy-low/sell-high with guardrails, and a live crowd-market lens. Ran every week of the 2026 season. | Python, ESPN API, FantasyCalc |
 | [reels-capture](https://github.com/mkang0306/reels-capture) | Telegram bot → knowledge vault: captures reels/posts/links with fully local Whisper transcription (Korean included). | Python (stdlib), yt-dlp, ffmpeg, mlx_whisper |
 | [second-brain-architecture](https://github.com/mkang0306/second-brain-architecture) | The memory system underneath all of the above: session protocols, transcript capture hooks, nightly synthesis, weekly accountability reviews. | Markdown vault, Claude Code hooks, launchd |
+
+## Research
+
+| Paper | Summary |
+|---|---|
+| [Tokenized US Treasuries](https://github.com/mkang0306/tokenized-treasuries-research) | How real-world assets actually work on-chain: market structure, issuer strategies (BUIDL, Ondo, BENJI, USTB), the DeFi integration problem, and layering risk. Blockchain at Emory Research Division, April 2026. |
 
 ## How I work
 
