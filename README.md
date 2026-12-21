@@ -1,4 +1,4 @@
-# Welcome
+# Hello
 
 I'm a student at Emory studying finance, organization & management, and data science, and I'm the Director of Research at Blockchain at Emory. I'm fascinated by the gap between how fast frontier tech is moving and how slowly institutions adopt it, and I want to be one of the people who helps translate between the two.
 
