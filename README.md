@@ -33,4 +33,4 @@ A Telegram bot I made to save reels and links I wanted to come back to, with tra
 
 ---
 
-If any of this sounds interesting, I'd love to talk. You can find me on [LinkedIn](https://www.linkedin.com/in/minho-kang-/).
+If any of this sounds interesting, I'd love to talk. You can find me on [LinkedIn](https://www.linkedin.com/in/minho-kang-/) or email me at minho.kang@emory.edu.
